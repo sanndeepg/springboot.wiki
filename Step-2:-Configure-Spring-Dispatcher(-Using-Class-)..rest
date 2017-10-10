@@ -1,0 +1,15 @@
+Extend your class by Abstract Class **WebMvcConfigurerAdapter**
+
+   **@Configuration**
+
+   public class MVCDispatcherConfig extends WebMvcConfigurerAdapter { ... }
+
+**Add viewResolver() as below :**
+
+         @Bean
+	 public InternalResourceViewResolver viewResolver() {
+	  InternalResourceViewResolver resolver = new InternalResourceViewResolver();
+	  resolver.setPrefix("/WEB-INF/views/"); 
+	  resolver.setSuffix(".jsp");
+	  return resolver;
+	 }
