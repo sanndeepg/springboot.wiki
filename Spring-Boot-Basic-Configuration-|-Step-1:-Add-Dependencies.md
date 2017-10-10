@@ -1,4 +1,4 @@
-# // Steps to configure your pom.
+# Easy Steps to configure your pom.
 
 ## **Set your repository & plugin repository details as below to point repo.spring.io**
 
