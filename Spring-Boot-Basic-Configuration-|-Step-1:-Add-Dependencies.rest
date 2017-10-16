@@ -24,6 +24,7 @@ For resolving plugins repositories
 **Inherit pom parent**
 
    <!-- This allows the module to inherit the groupId and / or the version of its parent POM 1.2.5.RELEASE -->
+
    <parent>
         <groupId>org.springframework.boot</groupId>
        <artifactId>spring-boot-starter-parent</artifactId>
