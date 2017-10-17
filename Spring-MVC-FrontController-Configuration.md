@@ -18,14 +18,14 @@ EX:
 		import org.springframework.context.annotation.ComponentScan;        
 		@EnableAutoConfiguration        
 		@SpringBootApplication        
-		@ComponentScan({    "org.app.controllers"    })        
-		public    class    ApplicationRunner    extends    SpringBootServletInitializer    {        
-			@Override        
-			protected    SpringApplicationBuilder    configure(SpringApplicationBuilder    application)    {            
-		            return    application.sources(ApplicationRunner.class);        
+		@ComponentScan({ "org.app.controllers" })        
+		public class ApplicationRunner extends SpringBootServletInitializer { 
+			@Override   
+			protected SpringApplicationBuilder configure(SpringApplicationBuilder    application) {            
+		            return application.sources(ApplicationRunner.class);        
 			}        
-			public    static    void    main(String[]    args)    {        
-		            SpringApplication.run(ApplicationRunner.class,    args);        
+			public static void main(String[] args)    {        
+		            SpringApplication.run(ApplicationRunner.class, args);        
 			}        
 		}        
 Run class 
