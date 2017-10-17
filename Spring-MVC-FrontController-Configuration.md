@@ -20,7 +20,7 @@ EX:
 	@EnableAutoConfiguration 
 	@SpringBootApplication   
 	@ComponentScan({ "org.app.controllers" })  
-	public class ApplicationRunner **extends SpringBootServletInitializer **{ 
+	public class ApplicationRunner extends SpringBootServletInitializer { 
 		@Override   
 		protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {            
 	            return application.sources(ApplicationRunner.class);        
@@ -30,11 +30,18 @@ EX:
 		}        
 	}        
 
-Run class 
+Run ApplicationRunner class:
 
-SpringBoot Will invoke apache web server.
-webserver runs in 8080.
-application will be running with out context path.
-services can be accessed with actions or mapping name directly.
-ex: localhost:8080                // will results in default page.
-    localhost:8080/response       // will find the service mapped with "response"
+Now Spring Boot will perform the action internally.
+
+1. Invokes configured web server.
+      Here it is tomcat. 
+      <dependency>
+ 	<groupId>org.springframework.boot</groupId>
+ 	<artifactId>spring-boot-starter-tomcat</artifactId>
+ 	<scope>provided</scope>
+     </dependency>
+2. Webserver will run with application with out context path.
+3. Services can be accessed with actions or mapping name directly.
+      ex: localhost:8080                // will results in default page.
+          localhost:8080/response       // will find the service mapped with "response"
