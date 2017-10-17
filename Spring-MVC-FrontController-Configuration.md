@@ -21,10 +21,10 @@ EX:
 		@ComponentScan({ "org.app.controllers" })        
 		public class ApplicationRunner extends SpringBootServletInitializer { 
 			@Override   
-			protected SpringApplicationBuilder configure(SpringApplicationBuilder    application) {            
+			protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {            
 		            return application.sources(ApplicationRunner.class);        
 			}        
-			public static void main(String[] args)    {        
+			public static void main(String[] args) {        
 		            SpringApplication.run(ApplicationRunner.class, args);        
 			}        
 		}        
