@@ -43,5 +43,5 @@ Now Spring Boot will perform the action internally.
      </dependency>
 2. Webserver will run with application with out context path.
 3. Services can be accessed with actions or mapping name directly.
-      ex: localhost:8080                // will results in default page.
+      >ex: localhost:8080                // will results in default page.
           localhost:8080/response       // will find the service mapped with "response"
